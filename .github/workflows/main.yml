@@ -24,10 +24,10 @@ jobs:
       run: echo "✅ No tests added yet."
 
     - name: Build Docker Image
-      run: docker build -t Poojitha/nodejs-demo-app .
+      run: docker build -t poojitha842/nodejs-demo-app .
 
     - name: Login to DockerHub
-      run: echo "${{ secrets.DOCKER_PASSWORD }}" | docker login -u "Poojitha" --password-stdin
+      run: echo "${{ secrets.MY_DOCKER_PASSWORD }}" | docker login -u "poojitha842" --password-stdin
 
     - name: Push Docker Image
-      run: docker push Poojitha/nodejs-demo-app
+      run: docker push poojitha842/nodejs-demo-app
